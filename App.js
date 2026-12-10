@@ -5,11 +5,9 @@ import {Quiz} from "./Quiz"
 export const App = () => {
     const [isGameStarted, setIsGameStarted] = React.useState(false)
     return (
-        <>
-            {isGameStarted ? <Quiz setIsGameStarted={setIsGameStarted}/>
-             : <StartPage
-                setIsGameStarted={setIsGameStarted}
-                />}
-        </>
+        isGameStarted ? <Quiz setIsGameStarted={setIsGameStarted}/>
+            : <StartPage
+            setIsGameStarted={setIsGameStarted}
+            />
     )
 }
