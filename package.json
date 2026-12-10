@@ -1,0 +1,21 @@
+{
+  "name": "Scrim-s04vvhd",
+  "description": "https://scrimba.com/fullstack-path-c0fullstack/~0vh/s0qedf4b9b/head",
+  "scripts": {
+    "watch": "webpack -w",
+    "build": "webpack"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "he": "1.2.0",
+    "clsx": "2.1.1",
+    "webpack": "^2.0"
+  },
+  "devDependencies": {
+    "babel-core": "^6.0",
+    "babel-loader": "^7.0",
+    "babel-preset-env": "*",
+    "babel-preset-react": "*"
+  }
+}

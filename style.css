@@ -1,0 +1,165 @@
+* {
+    box-sizing: border-box;
+    font-family: "Karla", sans-serif;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #F5F7FB;
+    color: #293264;
+    overflow-x: hidden;
+}
+
+body::before,
+body::after {
+    content: "";
+    position: fixed;
+    z-index: -1;
+    pointer-events: none;
+}
+
+body::before {       
+    top: -90px;
+    right: -90px;
+    width: clamp(160px, 22vw, 300px);
+    aspect-ratio: 1.1;
+    background-color: #FFFAD1;
+    border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+}
+
+body::after {    
+    bottom: -80px;
+    left: -80px;
+    width: clamp(150px, 20vw, 280px);
+    aspect-ratio: 1.15;
+    background-color: #DEEBF8;
+    border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+}
+
+.start-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 24px;
+}
+
+.start-title {
+    font-size: 31.25px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    margin: 0 0 8px;
+}
+
+.start-description {
+    font-size: 16px;
+    margin: 0 0 30px;
+}
+
+.start-button {
+    width: 193px;
+    padding: 18px 0;
+    font-size: 16px;
+    color: #F5F7FB;
+    background-color: #4D5B9E;
+    border: 0;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: background-color 150ms ease;
+}
+
+.start-button:hover {
+    background-color: #3E4A85;
+}
+
+.start-button:focus-visible {
+    outline: 2px solid #293264;
+    outline-offset: 3px;
+}
+
+.questions {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    margin: 20px 30px;
+}
+
+.question-div{
+    max-width: 450px;
+}
+
+.question-div > .question{
+    color: #293264;
+    font-weight: bold;
+}
+
+.unselected{
+    width: fit-content;
+    margin: 0px 10px 10px 0px;
+    color: #293264;
+    font-weight: bold;
+    font-size: 12px;
+    border: 1px solid #4D5B9E;
+    background-color: transparent;
+    border-radius: 10px;
+    padding: 5px 10px;
+}
+
+.selected {
+    background-color: #D6DBF5;
+    border: none;
+    width: fit-content;
+    margin: 0px 10px 10px 0px;
+    color: #293264;
+    font-weight: bold;
+    font-size: 12px;
+    border-radius: 10px;
+    padding: 5px 10px;
+}
+
+.correct{
+    background-color: #94D7A2;
+    border: none;
+    width: fit-content;
+    margin: 0px 10px 10px 0px;
+    color: #293264;
+    font-weight: bold;
+    font-size: 12px;
+    border-radius: 10px;
+    padding: 5px 10px;
+}
+
+.wrong{
+    background-color: #F8BCBC;
+    border: none;
+    width: fit-content;
+    margin: 0px 10px 10px 0px;
+    color: #293264;
+    font-weight: bold;
+    font-size: 12px;
+    border-radius: 10px;
+    padding: 5px 10px;
+}
+
+.low-opacity-buttons {
+    opacity: 0.5;
+}
+
+.check-button-div {
+    width: 100%;
+    text-align: center;   
+}
+
+.check-button {
+    min-width: 120px;
+    min-height: 35px;
+    font-size: 10.24px;
+    color: #F5F7FB;
+    background-color: #4D5B9E;
+    border: 0;
+    border-radius: 10px;
+}
+
