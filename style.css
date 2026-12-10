@@ -83,12 +83,14 @@ body::after {
 .questions {
     display: flex;
     flex-direction: column;
-    justify-content: start;
+    align-items: center;
     margin: 20px 30px;
 }
 
 .question-div{
+    width: 100%;
     max-width: 450px;
+    text-align: center;
 }
 
 .question-div > .question{
