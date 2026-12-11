@@ -7,7 +7,7 @@ export const Quiz = ({setIsGameStarted}) => {
     const [isGameDone, setIsGameDone] = React.useState(false)
     
     React.useEffect(() => {
-        fetch("https://opentdb.com/api.php?amount=5")
+        fetch("https://opentdb.com/api.php?amount=5&category=21")
             .then(res => res.json())
             .then(data => setQuestions(data.results.map(q => {
                 const correct = he.decode(q.correct_answer)
